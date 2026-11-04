@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://p-7432232a3a.doedjfi.cn/sitemap.xml
